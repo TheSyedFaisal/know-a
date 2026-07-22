@@ -1,7 +1,6 @@
 {
   "buildCommand": "next build",
   "outputDirectory": ".next",
-  "public": true,
   "headers": [
     {
       "source": "/public/:path*",
