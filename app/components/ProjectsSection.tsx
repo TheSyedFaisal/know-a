@@ -8,7 +8,7 @@ const projects = [
     id: 1,
     year: "2026",
     title: "SlayCanvas",
-    features: ["Date: 16/02/2024", "Services: AI Design + UX", "Category: Research Platform", "Client: KnowAI"],
+    features: ["Date: 16/02/2024", "Services: AI Design + UX", "Category: Research Platform", "Our Product"],
     categories: ["Category 1"],
     images: ["/Mockups/slaycanvas1.jpg", "/Mockups/slaycanvas.jpg"],
   },
