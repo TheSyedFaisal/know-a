@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import HeroSection from "./components/hero-section";
 import { Skeleton } from "@/components/ui/skeleton";
 import Portfolio from "./components/Portfolio";
+import Section2 from "./components/aboutCompo/Section2";
 const IntegrationsSection = dynamic(() => import("./components/IntegrationsSection"));
 const ProjectsSection = dynamic(() => import("./components/ProjectsSection"));
 const PersonalAssistantSlider = dynamic(() => import("./components/ServicesSection"));
@@ -73,16 +74,19 @@ export default function Home() {
     <>
       <div className="relative">
         <HeroSection />
-        <Articles />
+        <div className="relative flex flex-col items-center bg-black bg-[url('/contact-bg.svg')]   justify-center px-4 pt-26 pb-[100px]">
+
+        <Section2 />
+        </div>
         <Suspense fallback={<Skeleton className="h-96 w-full " />}>
           <Portfolio />
         </Suspense>
         <Suspense fallback={<Skeleton className="h-96 w-full" />}>
           <Services />
         </Suspense>
-        <Suspense fallback={<Skeleton className="h-96 w-full" />}>
+        {/* <Suspense fallback={<Skeleton className="h-96 w-full" />}>
           <PersonalAssistantSlider />
-        </Suspense>
+        </Suspense> */}
         <Suspense fallback={<Skeleton className="h-96 w-full" />}>
           <AutomationSection />
         </Suspense>

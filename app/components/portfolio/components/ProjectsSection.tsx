@@ -4,6 +4,32 @@ const ProjectsSection = () => {
   const projects = [
     {
       id: 1,
+      year: "2026",
+      title: "SlayCanvas",
+      features: [
+        "Date: 16/02/2024",
+        "Services: AI Design + UX",
+        "Category: Research Platform",
+        "Client: Our Product",
+      ],
+      categories: ["Figma Prototype"],
+      images: ["/Mockups/slaycanvas1.jpg", "/Mockups/slaycanvas.jpg"],
+    },
+    {
+      id: 2,
+      year: "2025",
+      title: "Corporate Workflow",
+      features: [
+        "Date: 22/07/2025",
+        "Services: AI + CRM + HR",
+        "Category: Process Optimization",
+        "Client: Corporate",
+      ],
+      categories: ["Project Overview"],
+      images: ["/Icons/two.jpg", "/Mockups/youtube.jpg"],
+    },
+    {
+      id: 3,
       year: "2024",
       title: "WhatsApp Blog Automation",
       features: [
@@ -13,33 +39,7 @@ const ProjectsSection = () => {
         "Client: Demo / SMEs",
       ],
       categories: ["Live Workflow"],
-      images: ["/Mockups/slaycanvas1.jpg", "/Mockups/slaycanvas.jpg"],
-    },
-    {
-      id: 2,
-      year: "2024",
-      title: "Corporate Workflow ",
-      features: [
-        "Date: 22/07/2024",
-        "Services: AI + CRM + HR",
-        "Category: Process Optimization",
-        "Client: Corporate",
-      ],
-      categories: ["Project Overview"],
-      images: ["/icons/3.jpg", "/Mockups/youtube.jpg"],
-    },
-    {
-      id: 3,
-      year: "2024",
-      title: "SlayCanvas",
-      features: [
-        "Date: 16/09/2024",
-        "Services: AI Design + UX",
-        "Category: Research Platform",
-        "Client: KnowAI",
-      ],
-      categories: ["Figma Prototype"],
-      images: ["/Mockups/wordpress.jpg", "/icons/1.jpg"],
+      images: ["/Mockups/wordpress.jpg", "/Icons/one.jpg"],
     },
   ];
 

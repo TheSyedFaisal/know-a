@@ -14,6 +14,7 @@ import { faqs as service2Faqs } from "@/app/servicesFAQs/service2";
 import { faqs as service3Faqs } from "@/app/servicesFAQs/service3";
 import { faqs as service4Faqs } from "@/app/servicesFAQs/service4";
 import { faqs as service5Faqs } from "@/app/servicesFAQs/service5";
+import { faqs as service6Faqs } from "@/app/servicesFAQs/service6";
 
 // All services data
 const allServices = [
@@ -62,6 +63,15 @@ value. Our consulting begins with a deep assessment of current operations, data 
       "We use AI insights to enhance workflows, reduce inefficiencies, and maximize productivity. Our optimization services identify bottlenecks in operations and recommend AI-powered solutions. By analyzing data patterns, we help organizations make smarter, faster decisions. We focus on cost reduction, output improvement, and quality enhancement simultaneously. Our optimization solutions adapt to multiple industries, from manufacturing to services. We emphasize measurable performance metrics, ensuring clear visibility into improvements. AI-enabled forecasting and resource allocation help organizations achieve sustainable growth. The goal is not just efficiency, but building resilient operations capable of adapting to future challenges.",
     heroImage: "/service-custom.jpg",
   },
+  {
+    id: 6,
+    title: "ERP System Integration",
+    description:
+      "Centralize your business operations into a single, cohesive ERP system. We configure and integrate comprehensive platforms to manage finance, HR, inventory, and sales, ensuring data consistency and streamlined workflows across all departments.",
+    detailedDescription:
+      "We specialize in seamlessly connecting and configuring comprehensive Enterprise Resource Planning (ERP) platforms to centralize your business operations. Our integration services bridge the gap between finance, human resources, inventory management, and sales departments, ensuring real-time data consistency and automated workflows. By breaking down operational silos, we enable unified reporting and enhanced decision-making capabilities across the entire organization. We handle custom API integrations, legacy system migrations, and platform configuration with a focus on minimal operational disruption. Our experts ensure your ERP system is optimized for scalability, security, and user adoption, empowering your team with a single source of truth for all business operations.",
+    heroImage: "/Graphics/erp-dashboard.png",
+  },
 ];
 
 export default function ServicePage() {
@@ -93,6 +103,9 @@ export default function ServicePage() {
       break;
     case 5:
       serviceFaqs = service5Faqs;
+      break;
+    case 6:
+      serviceFaqs = service6Faqs;
       break;
     default:
       serviceFaqs = undefined;

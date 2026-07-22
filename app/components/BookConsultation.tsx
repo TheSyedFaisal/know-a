@@ -60,6 +60,14 @@ const BookConsultation = ({ currentServiceId }: BookConsultationProps) => {
       topImage: "/operational.png",
       banner: "/Graphics/operational.png",
     },
+    {
+      id: 6, // Make sure to use a unique ID, or it can be dynamic.
+      title: "ERP System Integration",
+      description:
+        "Centralize your business operations into a single, cohesive ERP system. We configure and integrate comprehensive platforms to manage finance, HR, inventory, and sales, ensuring data consistency and streamlined workflows across all departments.",
+      topImage: "/ai-solution.png",
+      banner: "/Graphics/AI-solutions.png",
+    },
   ];
   const projects = currentServiceId
     ? allServices.filter((s) => s.id !== currentServiceId)
